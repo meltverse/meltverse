@@ -486,6 +486,14 @@ a { color: inherit; }
   line-height: 1.8;
   margin: 4px 0 0;
 }
+/* 用語集の中の詩や引用：改行をそのまま残して表示する */
+.glossary-verse {
+  white-space: pre-line;
+  margin: 10px 0 0;
+  padding-left: 12px;
+  border-left: 1px solid var(--border);
+  color: var(--muted);
+}
 
 /* ============ 小説タブ ============ */
 .novel-list {
