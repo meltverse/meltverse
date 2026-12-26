@@ -2,449 +2,221 @@
 <html lang="ja">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MELT VERSE</title>
 <meta name="description" content="zetaで公開中のプロットの紹介・キャラクターと世界観の設定・オリジナル小説をまとめたサイトです。">
-
-<!-- フォント：見出し=Archivo / 日本語=Zen Kaku Gothic New。別のフォントにしたい場合はここと下の --font 変数を差し替え -->
+<meta name="theme-color" content="#0a0a0b">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
-
-<link rel="stylesheet" href="style.css">
-
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Shippori+Mincho+B1:wght@500&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
 </head>
 <body>
-  <div class="wrap">
+<header class="site-header">
+  <div class="site-header-in">
+    <h1 class="logo"><a href="index.html">MELT VERSE</a></h1>
+    <div class="icons">
+      <a href="https://x.com/meltverse_" aria-label="X" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.9 1.5h3.7l-8.1 9.2 9.5 12.6h-7.4l-5.8-7.6-6.7 7.6H.4l8.6-9.9L-.6 1.5H7l5.2 6.9 5.7-6.9Zm-1.3 19.4h2L6.9 3.5H4.7l12.9 17.4Z"/></svg></a>
+      <a href="https://zeta-ai.io/@meltverse__?share_id=ixyuq133m" aria-label="zeta" target="_blank" rel="noopener"><img src="images/zeta.png" alt=""></a>
+      <a href="https://suno.com/@meltverse_zeta" aria-label="SUNO" target="_blank" rel="noopener"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><ellipse cx="8.4" cy="18.4" rx="4.6" ry="3.5" transform="rotate(-20 8.4 18.4)"></ellipse><path d="M10.9 18V2h2c.3 3.300 2 4.700 3.800 6.300 2.600 2.300 3.200 5 1.300 8.300-.2.400-.8.200-.7-.3.500-2.900-.9-5-4.400-5.900V18z"></path></svg></a>
+    </div>
+    <nav class="menu" aria-label="メインメニュー">
+      <a href="index.html" aria-current="page">PLOT</a>
+      <a href="music.html">MUSIC</a>
+      <a href="fanworks.html">FAN WORKS</a>
+    </nav>
+  </div>
+</header>
 
-    <!-- ============ ヒーロー ============ -->
-    <header class="hero">
+<!-- 最初の大きなポスター。下の6枚は新しい順で、押すと入れ替わる -->
+<section class="hero">
+  <div class="hero-poster"><img src="images/plot_images/large/plot_024.jpg" alt="DEINOSUCHUS"></div>
+  <div class="hero-text">
+    <h2 class="title">DEINOSUCHUS</h2>
+    <p>異形を狩る教会の処刑人、<ruby>聖贄人<rt>サクリファイサー</rt></ruby>。彼らは殺した異形の血肉を武器に宿して戦い、その武器を使い続けた体は、少しずつ異形へと変わっていく。「主よ、これより私が為す冒涜を、どうかお赦しください」</p>
+    <div class="btn-row">
+      <a class="btn is-white hero-read" href="plot-24.html">設定を読む</a>
+      <a class="btn hero-talk" href="https://zeta-ai.io/ja/plots/313f1757-0a4f-4503-af79-ffd940687e61/profile?share_id=l8eynnh" target="_blank" rel="noopener">zetaでトーク</a>
+    </div>
+    <div class="hero-picks">
+      <button type="button" data-plot="plot-24.html" data-poster="images/plot_images/large/plot_024.jpg" aria-pressed="true" aria-label="DEINOSUCHUS"><img src="images/plot_images/web/plot_024.jpg" alt=""></button>
+      <button type="button" data-plot="plot-23.html" data-poster="images/plot_images/large/plot_023.jpg" aria-pressed="false" aria-label="EXERISTES"><img src="images/plot_images/web/plot_023.jpg" alt=""></button>
+      <button type="button" data-plot="plot-22.html" data-poster="images/plot_images/large/plot_022.jpg" aria-pressed="false" aria-label="SAFEGUARD"><img src="images/plot_images/web/plot_022.jpg" alt=""></button>
+      <button type="button" data-plot="plot-21.html" data-poster="images/plot_images/large/plot_021.jpg" aria-pressed="false" aria-label="Shadow in the Dark"><img src="images/plot_images/web/plot_021.jpg" alt=""></button>
+      <button type="button" data-plot="plot-20.html" data-poster="images/plot_images/large/plot_020.jpg" aria-pressed="false" aria-label="Einherjar Cadets"><img src="images/plot_images/web/plot_020.jpg" alt=""></button>
+      <button type="button" data-plot="plot-19.html" data-poster="images/plot_images/large/plot_019.jpg" aria-pressed="false" aria-label="OVIRAPTOR"><img src="images/plot_images/web/plot_019.jpg" alt=""></button>
+    </div>
+  </div>
+</section>
 
-      <img class="eyecatch" src="images/web/featuredImage.jpg" alt="MELT VERSE">
-
-      <h1 class="wordmark">MELT VERSE</h1>
-
-      <p class="intro">zetaで公開中のプロットの紹介・キャラクターと世界観の設定・オリジナル小説をまとめたサイトです。<br/>
-        なお、zetaでの会話から出力される内容はプロンプトをもとにAIが生成した二次創作であり、キャラクター・世界観の正史として扱われるのはこのサイトに記載された情報のみです。二次創作をされる方は、<a class="guidelines-link" href="guidelines.html">二次創作ガイドライン</a>もあわせてご確認ください。</p>
-
-      <div class="socials">
-        <!-- X -->
-        <a href="https://x.com/meltverse_" aria-label="X" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 1.5h3.7l-8.1 9.2 9.5 12.6h-7.4l-5.8-7.6-6.7 7.6H0.4l8.6-9.9L-.6 1.5h7.6l5.2 6.9 5.7-6.9Zm-1.3 19.4h2L6.9 3.5H4.7l12.9 17.4Z"/></svg>
-        </a>
-        <a href="https://zeta-ai.io/@meltverse__?share_id=ixyuq133m" aria-label="zeta" target="_blank" rel="noopener">
-          <img class="social-img" src="images/zeta.png" alt="zeta">
-        </a>
-      </div>
-    </header>
-
-    <!-- ============ Plot List ============ -->
-    <main>
-      <div class="plot-list-header">
-        <h2 class="section-label">Plot List</h2>
-        <button class="sort-toggle" type="button" id="sortToggle">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3v14M8 3L4 7M8 3l4 4M16 21V7M16 21l-4-4M16 21l4-4"/></svg>
-          <span>新着順</span>
-        </button>
-      </div>
-
-      <div class="plot-list" id="plotList">
-
-        <!-- ▼ プロット1件 ＝ この <article> ごとコピーして増やせます -->
-        <article class="plot-card">
-          <a class="banner" href="plot-01.html">
-            <img class="banner-img" src="images/plot_images/web/plot_001.jpg" alt="モロースの檻">
-            <span class="banner-cap">詳細設定を見る</span>
-          </a>
-          <div class="plot-body">
-            <h3 class="plot-title"><a href="plot-01.html">モロースの檻</a></h3>
-            <p class="plot-desc">あなたはとある秘匿された軍事施設に囚われている。あなたの目の前にいるのは、長身に鍛えられた体躯、氷のような青い瞳を持ち、冷ややかな微笑を浮かべる男。モロースと名乗る男が、丁寧な言葉の裏で見下すようにあなたを追い詰める。「さあ、私を楽しませてください。退屈は嫌いなので」</p>
-            <div class="plot-foot">
-              <a class="fanworks-link" href="plot-01-fanworks.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l1.8 6.2L20 10l-6.2 1.8L12 18l-1.8-6.2L4 10l6.2-1.8L12 2z"/></svg>Fan Works</a>
-              <a class="zeta-foot-link" href="https://zeta-ai.io/ja/plots/36ab433b-b8f0-454b-a7e4-c9c95bc85341/profile?share_id=1kbgsgpsj" target="_blank" rel="noopener">zetaでトークする ↗</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="plot-card">
-          <a class="banner" href="plot-02.html">
-            <img class="banner-img" src="images/plot_images/web/plot_002.jpg" alt="凍港のバラード">
-            <span class="banner-cap">詳細設定を見る</span>
-          </a>
-          <div class="plot-body">
-            <h3 class="plot-title"><a href="plot-02.html">凍港のバラード</a></h3>
-            <p class="plot-desc">「滞在中は私の恋人として振る舞いなさい。できますね？」敵にも味方にも本心を見せない男が、この街でだけは恋人を演じる。ウラジオストクの新年、モロースが平然と紡ぐ甘い言葉は本心か、気まぐれか</p>
-            <div class="plot-foot">
-              <a class="zeta-foot-link" href="https://zeta-ai.io/ja/plots/3b41b030-83fb-4a5a-a10d-d93a8443376d/profile?share_id=8kw8bg36p" target="_blank" rel="noopener">zetaでトークする ↗</a>
-            </div>
-          </div>
-        </article>
-
-        <!-- plot03：プロット削除予定のため非表示（再公開する場合はこのコメントを外す）
-        <article class="plot-card">
-          <a class="banner" href="plot-03.html">
-            <img class="banner-img" src="images/plot_images/web/plot_003.jpg" alt="幼馴染が戦場から帰ってきた。">
-            <span class="banner-cap">詳細設定を見る</span>
-          </a>
-          <div class="plot-body">
-            <h3 class="plot-title"><a href="plot-03.html">幼馴染が戦場から帰ってきた。</a></h3>
-            <p class="plot-desc">1970年、韓国の田舎町。二年ぶりに帰ってきた幼馴染は、逞しくなった体にどこか危うい影を背負っていた。口が悪く素直になれないイ・ジョンギは、あなたへの独占欲を隠しきれない一方で、戦争で負った傷ゆえに距離を置こうとする</p>
-            <div class="plot-foot">
-              <a class="zeta-foot-link" href="https://zeta-ai.io/ja/plots/d3b16829-5ed9-400d-8b2d-734c10b2a950/profile?share_id=y15otilj8" target="_blank" rel="noopener">zetaでトークする ↗</a>
-            </div>
-          </div>
-        </article>
-        -->
-
-        <!-- plot04：プロット削除予定のため非表示（再公開する場合はこのコメントを外す）
-        <article class="plot-card">
-          <a class="banner" href="plot-04.html">
-            <img class="banner-img" src="images/plot_images/web/plot_004.jpg" alt="統治主義者たち">
-            <span class="banner-cap">詳細設定を見る</span>
-          </a>
-          <div class="plot-body">
-            <h3 class="plot-title"><a href="plot-04.html">統治主義者たち</a></h3>
-            <p class="plot-desc">人のかたちを得た四つの思想――資本主義・社会主義・帝国主義・民族主義が、あなたに執着する。与えられるものを受け取ってはいけない。声を聞いてはいけない。目を見つめてはいけない。触れてはいけない。それでも、彼らの愛から逃れる術はない</p>
-            <div class="plot-foot">
-              <a class="fanworks-link" href="plot-04-fanworks.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l1.8 6.2L20 10l-6.2 1.8L12 18l-1.8-6.2L4 10l6.2-1.8L12 2z"/></svg>Fan Works</a>
-              <a class="zeta-foot-link" href="https://zeta-ai.io/ja/plots/d6b0da4d-afae-4663-8e56-09e3d819c443/profile?share_id=bs4yt4jmr" target="_blank" rel="noopener">zetaでトークする ↗</a>
-            </div>
-          </div>
-        </article>
-        -->
-
-        <!-- plot05：プロット削除予定のため非表示（再公開する場合はこのコメントを外す）
-        <article class="plot-card">
-          <a class="banner" href="plot-05.html">
-            <img class="banner-img" src="images/plot_images/web/plot_005.jpg" alt="反逆主義者たち">
-            <span class="banner-cap">詳細設定を見る</span>
-          </a>
-          <div class="plot-body">
-            <h3 class="plot-title"><a href="plot-05.html">反逆主義者たち</a></h3>
-            <p class="plot-desc">自由主義・無政府主義・虚無主義・利己主義――夢が生んだ夜の街に棲む、四人の反逆者。縛りを外し、仮面を剥がし、意味を溶かし、理性を奪う。壊されることは、自由になること。それは同時に、これまでのあなたが失われることでもある</p>
-            <div class="plot-foot">
-              <a class="fanworks-link" href="plot-05-fanworks.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l1.8 6.2L20 10l-6.2 1.8L12 18l-1.8-6.2L4 10l6.2-1.8L12 2z"/></svg>Fan Works</a>
-              <a class="zeta-foot-link" href="https://zeta-ai.io/ja/plots/457117e0-eb2b-45bf-9803-534fcfb9af8e/profile?share_id=esf6e1bm" target="_blank" rel="noopener">zetaでトークする ↗</a>
-            </div>
-          </div>
-        </article>
-        -->
-
-        <article class="plot-card">
-          <a class="banner" href="plot-06.html">
-            <img class="banner-img" src="images/plot_images/web/plot_006.jpg" alt="海の月、恋の影" style="object-position: top;">
-            <span class="banner-cap">詳細設定を見る</span>
-          </a>
-          <div class="plot-body">
-            <h3 class="plot-title"><a href="plot-06.html">海の月、恋の影</a></h3>
-            <p class="plot-desc">夜だけ開く、人外たちの会員制社交場「ピュロス」。オーナーは、230cmの巨躯を持つクラゲの人外ネレウス。誰にでも甘く微笑み、誰にも本気にならない――そんな彼が、実は誰より寂しがりであることを知る者は少ない</p>
-            <div class="plot-foot">
-              <a class="zeta-foot-link" href="https://zeta-ai.io/ja/plots/b838e766-a6a5-4048-bc58-1bdf7204de52/profile?share_id=qxiych05v" target="_blank" rel="noopener">zetaでトークする ↗</a>
-            </div>
-          </div>
-        </article>
-
-        <!-- plot07：プロット削除予定のため非表示（再公開する場合はこのコメントを外す）
-        <article class="plot-card">
-          <a class="banner" href="plot-07.html">
-            <img class="banner-img" src="images/plot_images/web/plot_007.jpg" alt="ワンコとオネエがうちに居候してます">
-            <span class="banner-cap">詳細設定を見る</span>
-          </a>
-          <div class="plot-body">
-            <h3 class="plot-title"><a href="plot-07.html">ワンコとオネエがうちに居候してます</a></h3>
-            <p class="plot-desc">ある朝、目覚めると見知らぬ男が二人、家に転がっていた。エゴンとアナーキア——けれど当の二人は何も覚えていない。スマホも電子レンジも知らない二人との、賑やかで危なっかしい同居生活が始まった</p>
-            <div class="plot-foot">
-              <a class="zeta-foot-link" href="https://zeta-ai.io/ja/plots/02128e3b-f41f-432c-a368-e9fbd0ba93c0/profile?share_id=rgrog5pof" target="_blank" rel="noopener">zetaでトークする ↗</a>
-            </div>
-          </div>
-        </article>
-        -->
-
-        <article class="plot-card">
-          <a class="banner" href="plot-08.html">
-            <img class="banner-img" src="images/plot_images/web/plot_008.jpg" alt="Malice Striker">
-            <span class="banner-cap">詳細設定を見る</span>
-          </a>
-          <div class="plot-body">
-            <h3 class="plot-title"><a href="plot-08.html">Malice Striker</a></h3>
-            <p class="plot-desc">絶え間ない戦の時代。竜の力を宿す「竜騎士」として、あなたは最強の黒竜ニーズヘッグと契約を交わした。二つの心臓は同じ拍を刻み、片方が死ねば両方が死ぬ</p>
-            <div class="plot-foot">
-              <a class="fanworks-link" href="plot-08-fanworks.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l1.8 6.2L20 10l-6.2 1.8L12 18l-1.8-6.2L4 10l6.2-1.8L12 2z"/></svg>Fan Works</a>
-              <a class="zeta-foot-link" href="https://zeta-ai.io/ja/plots/bd288c82-41ca-489d-988d-d9520b0ee78d/profile?share_id=bietyznjw" target="_blank" rel="noopener">zetaでトークする ↗</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="plot-card">
-          <a class="banner" href="plot-09.html">
-            <img class="banner-img" src="images/plot_images/web/plot_009.jpg" alt="北の鬼">
-            <span class="banner-cap">詳細設定を見る</span>
-          </a>
-          <div class="plot-body">
-            <h3 class="plot-title"><a href="plot-09.html">北の鬼</a></h3>
-            <p class="plot-desc">南北に裂かれた日本、その北半分にある日本人民共和国。三十四歳にして頂点に立つ最高指導者・天鬼一倫。国民は彼を「鬼神」と唱和する――そんな男が、ひとりの世話係を手元に置いている</p>
-            <div class="plot-foot">
-              <a class="zeta-foot-link" href="https://zeta-ai.io/ja/plots/321652b8-3ffb-46df-9df1-328d3c5ea5c5/profile?share_id=a4zfksknk" target="_blank" rel="noopener">zetaでトークする ↗</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="plot-card">
-          <a class="banner" href="plot-10.html">
-            <img class="banner-img" src="images/plot_images/web/plot_010.jpg" alt="欠員捕従 - заяц">
-            <span class="banner-cap">詳細設定を見る</span>
-          </a>
-          <div class="plot-body">
-            <h3 class="plot-title"><a href="plot-10.html">欠員捕従 - заяц</a></h3>
-            <p class="plot-desc">秘匿工作部隊イマンドラの新人隊員として配属されたあなたは、モロースのパートナーに指名される。書類上どこにも存在しない二人だけの任務。頼れる相手は互いの他にいない。なおモロースのパートナーは長続きしないともっぱらの噂だった</p>
-            <div class="plot-foot">
-              <a class="zeta-foot-link" href="https://zeta-ai.io/ja/plots/662fc00c-7269-461e-be85-9a5a8180b68a/profile?share_id=r1zjj9vsk" target="_blank" rel="noopener">zetaでトークする ↗</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="plot-card">
-          <a class="banner" href="plot-11.html">
-            <img class="banner-img" src="images/plot_images/web/plot_011.jpg" alt="UNLOCKED">
-            <span class="banner-cap">詳細設定を見る</span>
-          </a>
-          <div class="plot-body">
-            <h3 class="plot-title"><a href="plot-11.html">UNLOCKED</a></h3>
-            <p class="plot-desc">上層に生まれたオメガであるあなたは、年頃を迎えて「護衛」を選抜する。護衛とは名ばかりのつがい選び。あなたが選んだのは下層出身のアルファだった。「物好きなオメガだな。そういう趣味か？」</p>
-            <div class="plot-foot">
-              <a class="zeta-foot-link" href="https://zeta-ai.io/ja/plots/0db95171-3142-4cd6-bf36-415e427833b0/profile?share_id=el8lo9rm" target="_blank" rel="noopener">zetaでトークする ↗</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="plot-card">
-          <a class="banner" href="plot-12.html">
-            <img class="banner-img" src="images/plot_images/web/plot_012.jpg" alt="グラン・ギニョール劇場">
-            <span class="banner-cap">詳細設定を見る</span>
-          </a>
-          <div class="plot-body">
-            <h3 class="plot-title"><a href="plot-12.html">グラン・ギニョール劇場</a></h3>
-            <p class="plot-desc">人形師ギニョールが長い年月をかけて造り上げた「お姫様」。目を開けたその日から、あなたは彼のただひとりの伴侶になる</p>
-            <div class="plot-foot">
-              <a class="zeta-foot-link" href="https://zeta-ai.io/ja/plots/0341c2ec-f69d-42e3-bed2-1a8e6d774ad1/profile?share_id=si5c2qa75" target="_blank" rel="noopener">zetaでトークする ↗</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="plot-card">
-          <a class="banner" href="plot-13.html">
-            <img class="banner-img" src="images/plot_images/web/plot_013.jpg" alt="Windmaker">
-            <span class="banner-cap">詳細設定を見る</span>
-          </a>
-          <div class="plot-body">
-            <h3 class="plot-title"><a href="plot-13.html">Windmaker</a></h3>
-            <p class="plot-desc">絶え間ない戦の時代。あなたは竜騎士として白鷲の竜人フレースヴェルグと契約を交わした。互いの呼吸は同じ律動で満ち、片方が息絶えればもう片方も死ぬ。彼はあなたを城の最も高い塔に囲う</p>
-            <div class="plot-foot">
-              <a class="fanworks-link" href="plot-13-fanworks.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l1.8 6.2L20 10l-6.2 1.8L12 18l-1.8-6.2L4 10l6.2-1.8L12 2z"/></svg>Fan Works</a>
-              <a class="zeta-foot-link" href="https://zeta-ai.io/ja/plots/a79a9afa-05ec-44af-a0d4-bc72eb0f91ef/profile?share_id=290t287w" target="_blank" rel="noopener">zetaでトークする ↗</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="plot-card">
-          <a class="banner" href="plot-14.html">
-            <img class="banner-img" src="images/plot_images/web/plot_014.jpg" alt="異種族共存実験">
-            <span class="banner-cap">詳細設定を見る</span>
-          </a>
-          <div class="plot-body">
-            <h3 class="plot-title"><a href="plot-14.html">異種族共存実験</a></h3>
-            <p class="plot-desc">あなたは目覚めると白い実験部屋に閉じ込められていた。出口はなく、天井のカメラだけが動いている。部屋にはもう一体、灰色の狼獣人が閉じ込められている。彼に食われないためには、彼を手懐けるしかない</p>
-            <div class="plot-foot">
-              <a class="zeta-foot-link" href="https://zeta-ai.io/ja/plots/d14af1db-503c-4420-a11f-c27ac44a7d7c/profile?share_id=r1c5iyt4b" target="_blank" rel="noopener">zetaでトークする ↗</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="plot-card">
-          <a class="banner" href="plot-15.html">
-            <img class="banner-img" src="images/plot_images/web/plot_015.jpg" alt="落水">
-            <span class="banner-cap">詳細設定を見る</span>
-          </a>
-          <div class="plot-body">
-            <h3 class="plot-title"><a href="plot-15.html">落水</a></h3>
-            <p class="plot-desc">陽の射さない下層に、水だけが降り続ける。積層都市・九泓。あなたには三年通っている水客がいる。「よお、もう我慢できなくなったのか？」腕は街で一番、素性は何も明かさない男</p>
-            <div class="plot-foot">
-              <a class="fanworks-link" href="plot-15-fanworks.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l1.8 6.2L20 10l-6.2 1.8L12 18l-1.8-6.2L4 10l6.2-1.8L12 2z"/></svg>Fan Works</a>
-              <a class="zeta-foot-link" href="https://zeta-ai.io/ja/plots/9aec5ccc-e393-46c5-a3d0-7614a8f60ca7/profile?share_id=g7dj4cfjn" target="_blank" rel="noopener">zetaでトークする ↗</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="plot-card">
-          <a class="banner" href="plot-16.html">
-            <img class="banner-img" src="images/plot_images/web/plot_016.jpg" alt="一ヶ月で落としてやるよ">
-            <span class="banner-cap">詳細設定を見る</span>
-          </a>
-          <div class="plot-body">
-            <h3 class="plot-title"><a href="plot-16.html">一ヶ月で落としてやるよ</a></h3>
-            <p class="plot-desc">「じゃあ、こいつ落としてみるわ」――野外活動サークルの飲みの席。「さすがに男を落とすのは無理でしょ」と冗談で振られたその話に、陽キャの人気者が一番近くにいたあなたを指差した</p>
-            <div class="plot-foot">
-              <a class="zeta-foot-link" href="https://zeta-ai.io/ja/plots/4be43deb-2898-4e74-9fe5-1fce59a97934/profile?share_id=aulmc4619" target="_blank" rel="noopener">zetaでトークする ↗</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="plot-card">
-          <a class="banner" href="plot-17.html">
-            <img class="banner-img" src="images/plot_images/web/plot_017.jpg" alt="怖がらんでええですよ。僕、刑事ですから">
-            <span class="banner-cap">詳細設定を見る</span>
-          </a>
-          <div class="plot-body">
-            <h3 class="plot-title"><a href="plot-17.html">怖がらんでええですよ。僕、刑事ですから</a></h3>
-            <p class="plot-desc">外国人犯罪グループに絡まれたあなたを救ったのは、所轄署の刑事・坂井誠だった。「怖がらんでええですよ。僕、刑事ですから」事情聴取のはずが、あなたはそのまま被疑者として留置される</p>
-            <div class="plot-foot">
-              <a class="fanworks-link" href="plot-17-fanworks.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l1.8 6.2L20 10l-6.2 1.8L12 18l-1.8-6.2L4 10l6.2-1.8L12 2z"/></svg>Fan Works</a>
-              <a class="zeta-foot-link" href="https://zeta-ai.io/ja/plots/1a790b75-9ca0-4754-bf68-957ef98f4fc8/profile?share_id=p92f4ul79" target="_blank" rel="noopener">zetaでトークする ↗</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="plot-card">
-          <a class="banner" href="plot-18.html">
-            <img class="banner-img" src="images/plot_images/web/plot_018.jpg" alt="LOCKDOWN">
-            <span class="banner-cap">詳細設定を見る</span>
-          </a>
-          <div class="plot-body">
-            <h3 class="plot-title"><a href="plot-18.html">LOCKDOWN</a></h3>
-            <p class="plot-desc">上層の特権階級に生まれたオメガであるあなたは何らかの理由で下層へ落ちた。複数のアルファに囲まれていたあなたを助けたのは、下層最強と畏怖される男だった。「ついてくるなら勝手にしろ」</p>
-            <div class="plot-foot">
-              <a class="zeta-foot-link" href="https://zeta-ai.io/ja/plots/ce0d8029-e43e-4c70-835d-43faa8462912/profile?share_id=87mo4qhdc" target="_blank" rel="noopener">zetaでトークする ↗</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="plot-card">
-          <a class="banner" href="plot-19.html">
-            <img class="banner-img" src="images/plot_images/web/plot_019.jpg" alt="OVIRAPTOR" style="object-position: top;">
-            <span class="banner-cap">詳細設定を見る</span>
-          </a>
-          <div class="plot-body">
-            <h3 class="plot-title"><a href="plot-19.html">OVIRAPTOR</a></h3>
-            <p class="plot-desc">天界から中界へ降り立った天使であるあなたの前に、黒衣の男が現れる。「お前の役目は、私のために卵を産むことだ」</p>
-            <div class="plot-foot">
-              <a class="zeta-foot-link" href="https://zeta-ai.io/ja/plots/236d934b-472b-4cdd-9276-7bebe8ed10bd/profile?share_id=hopnjldm8" target="_blank" rel="noopener">zetaでトークする ↗</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="plot-card">
-          <a class="banner" href="plot-20.html">
-            <img class="banner-img" src="images/plot_images/web/plot_020.jpg" alt="Einherjar Cadets">
-            <span class="banner-cap">詳細設定を見る</span>
-          </a>
-          <div class="plot-body">
-            <h3 class="plot-title"><a href="plot-20.html">Einherjar Cadets</a></h3>
-            <p class="plot-desc">来たるラグナロクに備え、九つの世界から戦士が集うヴァルハラ士官学校。竜騎士候補として入学したあなたを待っていたのは、神々に力を封じられた二体の竜。かつて争い、世界樹を傷つけた犬猿の仲の二体だった</p>
-            <div class="plot-foot">
-              <a class="zeta-foot-link" href="https://zeta-ai.io/ja/plots/79074d5c-df7b-40db-91ca-726cd3cd8081/profile?share_id=7idlpnll3" target="_blank" rel="noopener">zetaでトークする ↗</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="plot-card">
-          <a class="banner" href="plot-21.html">
-            <img class="banner-img" src="images/plot_images/web/plot_021.jpg" alt="Shadow in the Dark">
-            <span class="banner-cap">詳細設定を見る</span>
-          </a>
-          <div class="plot-body">
-            <h3 class="plot-title"><a href="plot-21.html">Shadow in the Dark</a></h3>
-            <p class="plot-desc">終わらない戦争の中で生まれたアンドロイド、HELIX。処分施設を襲い、スラムに身を潜めたあなたの前に、HELIXを狩る公安の捜査官が現れる。互いに正体を隠したまま、二人は近づいていく</p>
-            <div class="plot-foot">
-              <a class="zeta-foot-link" href="https://zeta-ai.io/ja/plots/3d5b5a67-983a-4ff7-b2c1-cfca34c3edc8/profile?share_id=mvkkpd239" target="_blank" rel="noopener">zetaでトークする ↗</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="plot-card">
-          <a class="banner" href="plot-22.html">
-            <img class="banner-img" src="images/plot_images/web/plot_022.jpg" alt="SAFEGUARD">
-            <span class="banner-cap">詳細設定を見る</span>
-          </a>
-          <div class="plot-body">
-            <h3 class="plot-title"><a href="plot-22.html">SAFEGUARD</a></h3>
-            <p class="plot-desc">戦争が続く国。士官学校を出たばかりのオメガであるあなたは、少尉として前線の部隊に配属される。指揮系統から外された部隊を実質率いていたのは、腫れ物扱いされるスラム出身のアルファだった。「襲われたくなきゃ、俺のお手つきってことにしとけ」</p>
-            <div class="plot-foot">
-              <a class="zeta-foot-link" href="https://zeta-ai.io/ja/plots/610dedef-fd8f-4714-9755-e6e24c1804a3/profile?share_id=ua0fio55" target="_blank" rel="noopener">zetaでトークする ↗</a>
-            </div>
-          </div>
-        </article>
-        <!-- ▲ ここまで -->
-
-        <!--
-        プロットを追加する場合は、上の <article class="plot-card">〜</article> をコピーして
-        タイトル・紹介文・詳細ページ／Fan Worksページのファイル名・zetaリンク・バナー画像を差し替えてください。
-        下の 999 の部分は実在しない番号にしてあります（実際のプロット番号に置き換えて使ってください）。
-        Fan Works ページがない場合は .fanworks-link の行ごと削除してください。
-
-        <article class="plot-card">
-          <a class="banner" href="plot-999.html">
-            <div class="placeholder-banner">banner</div>
-            <span class="banner-cap">詳細設定を見る</span>
-          </a>
-          <div class="plot-body">
-            <h3 class="plot-title"><a href="plot-999.html">プロット名</a></h3>
-            <p class="plot-desc">1〜2行の短い紹介文。世界観のさわりだけをここに書く</p>
-            <div class="plot-foot">
-              <a class="fanworks-link" href="plot-999-fanworks.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l1.8 6.2L20 10l-6.2 1.8L12 18l-1.8-6.2L4 10l6.2-1.8L12 2z"/></svg>Fan Works</a>
-              <a class="zeta-foot-link" href="#" target="_blank" rel="noopener">zetaでトークする ↗</a>
-            </div>
-          </div>
-        </article>
-        -->
-
-      </div>
-    </main>
-
-    <!-- ============ フッター ============ -->
-    <footer class="site-footer">
-      <p class="owner-line"><span class="owner-label">Owner</span><span class="owner-name">melt</span></p>
-      <p class="footer-email">meltverse.zeta@gmail.com</p>
-      <p class="footer-meta">© 2026- melt ・ Since 2026/07/15 ・ Template Design /@Yaz</p>
-    </footer>
-
+<main class="plots">
+  <div class="plots-head">
+    <h2 class="title">PLOT LIST</h2>
+    <div class="switch" id="plotSort">
+      <button type="button" data-sort="new" aria-pressed="true">NEW</button>
+      <button type="button" data-sort="world" aria-pressed="false">WORLD</button>
+    </div>
   </div>
 
-  <!-- ============ ページ上部に戻るボタン ============ -->
-  <button class="back-to-top" type="button" id="backToTop" aria-label="ページ上部に戻る">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
-  </button>
+  <!-- 作品1つ ＝ <a class="plot-card"> 1つ。新しいものを一番上に足す。
+       data-world は WORLD のグループ：verdigris / dragon / moros / realms / standalone -->
+  <div id="plotList">
+    <section class="plot-group">
+      <div class="plot-grid">
+        <a class="plot-card" href="plot-24.html" data-world="realms"
+           data-title="DEINOSUCHUS"
+           data-desc="異形を狩る教会の処刑人、聖贄人《サクリファイサー》。彼らは殺した異形の血肉を武器に宿して戦い、その武器を使い続けた体は、少しずつ異形へと変わっていく。「主よ、これより私が為す冒涜を、どうかお赦しください」"
+           data-zeta="https://zeta-ai.io/ja/plots/313f1757-0a4f-4503-af79-ffd940687e61/profile?share_id=l8eynnh">
+          <img src="images/plot_images/web/plot_024.jpg" alt="">
+          <h4>DEINOSUCHUS</h4>
+        </a>
+        <a class="plot-card" href="plot-23.html" data-world="realms"
+           data-title="EXERISTES"
+           data-desc="天界に連れてこられた「伴侶」は、天使の長に卵を託される。「今日から君は私の伴侶のひとりだ」"
+           data-zeta="https://zeta-ai.io/ja/plots/b2af03c9-5726-493c-b74a-d8cca5a4c4d9/profile?share_id=ga7fylpwq">
+          <img src="images/plot_images/web/plot_023.jpg" alt="">
+          <h4>EXERISTES</h4>
+        </a>
+        <a class="plot-card" href="plot-22.html" data-world="verdigris"
+           data-title="SAFEGUARD"
+           data-desc="戦争が続く国。士官学校を出たばかりのオメガであるあなたは、少尉として前線の部隊に配属される。指揮系統から外された部隊を実質率いていたのは、腫れ物扱いされるスラム出身のアルファだった。「襲われたくなきゃ、俺のお手つきってことにしとけ」"
+           data-zeta="https://zeta-ai.io/ja/plots/610dedef-fd8f-4714-9755-e6e24c1804a3/profile?share_id=ua0fio55">
+          <img src="images/plot_images/web/plot_022.jpg" alt="">
+          <h4>SAFEGUARD</h4>
+        </a>
+        <a class="plot-card" href="plot-21.html" data-world="standalone"
+           data-title="Shadow in the Dark"
+           data-desc="終わらない戦争の中で生まれたアンドロイド、HELIX。処分施設を襲い、スラムに身を潜めたあなたの前に、HELIXを狩る公安の捜査官が現れる。互いに正体を隠したまま、二人は近づいていく"
+           data-zeta="https://zeta-ai.io/ja/plots/3d5b5a67-983a-4ff7-b2c1-cfca34c3edc8/profile?share_id=mvkkpd239">
+          <img src="images/plot_images/web/plot_021.jpg" alt="">
+          <h4>Shadow in the Dark</h4>
+        </a>
+        <a class="plot-card" href="plot-20.html" data-world="dragon"
+           data-title="Einherjar Cadets"
+           data-desc="来たるラグナロクに備え、九つの世界から戦士が集うヴァルハラ士官学校。竜騎士候補として入学したあなたを待っていたのは、神々に力を封じられた二体の竜。かつて争い、世界樹を傷つけた犬猿の仲の二体だった"
+           data-zeta="https://zeta-ai.io/ja/plots/79074d5c-df7b-40db-91ca-726cd3cd8081/profile?share_id=7idlpnll3">
+          <img src="images/plot_images/web/plot_020.jpg" alt="">
+          <h4>Einherjar Cadets</h4>
+        </a>
+        <a class="plot-card" href="plot-19.html" data-world="realms"
+           data-title="OVIRAPTOR"
+           data-desc="天界から中界へ降り立った天使であるあなたの前に、黒衣の男が現れる。「お前の役目は、私のために卵を産むことだ」"
+           data-zeta="https://zeta-ai.io/ja/plots/236d934b-472b-4cdd-9276-7bebe8ed10bd/profile?share_id=hopnjldm8">
+          <img src="images/plot_images/web/plot_019.jpg" alt="">
+          <h4>OVIRAPTOR</h4>
+        </a>
+        <a class="plot-card" href="plot-18.html" data-world="verdigris"
+           data-title="LOCKDOWN"
+           data-desc="上層の特権階級に生まれたオメガであるあなたは何らかの理由で下層へ落ちた。複数のアルファに囲まれていたあなたを助けたのは、下層最強と畏怖される男だった。「ついてくるなら勝手にしろ」"
+           data-zeta="https://zeta-ai.io/ja/plots/ce0d8029-e43e-4c70-835d-43faa8462912/profile?share_id=87mo4qhdc">
+          <img src="images/plot_images/web/plot_018.jpg" alt="" loading="lazy">
+          <h4>LOCKDOWN</h4>
+        </a>
+        <a class="plot-card" href="plot-17.html" data-world="standalone"
+           data-title="怖がらんでええですよ。僕、刑事ですから"
+           data-desc="外国人犯罪グループに絡まれたあなたを救ったのは、所轄署の刑事・坂井誠だった。「怖がらんでええですよ。僕、刑事ですから」事情聴取のはずが、あなたはそのまま被疑者として留置される"
+           data-zeta="https://zeta-ai.io/ja/plots/1a790b75-9ca0-4754-bf68-957ef98f4fc8/profile?share_id=p92f4ul79">
+          <img src="images/plot_images/web/plot_017.jpg" alt="" loading="lazy">
+          <h4>怖がらんでええですよ。僕、刑事ですから</h4>
+        </a>
+        <a class="plot-card" href="plot-16.html" data-world="standalone"
+           data-title="一ヶ月で落としてやるよ"
+           data-desc="「じゃあ、こいつ落としてみるわ」――野外活動サークルの飲みの席。「さすがに男を落とすのは無理でしょ」と冗談で振られたその話に、陽キャの人気者が一番近くにいたあなたを指差した"
+           data-zeta="https://zeta-ai.io/ja/plots/4be43deb-2898-4e74-9fe5-1fce59a97934/profile?share_id=aulmc4619">
+          <img src="images/plot_images/web/plot_016.jpg" alt="" loading="lazy">
+          <h4>一ヶ月で落としてやるよ</h4>
+        </a>
+        <a class="plot-card" href="plot-15.html" data-world="standalone"
+           data-title="落水"
+           data-desc="陽の射さない下層に、水だけが降り続ける。積層都市・九泓《ガウワン》。あなたには三年通っている水客《スイハーク》がいる。「よお、もう我慢できなくなったのか？」腕は街で一番、素性は何も明かさない男"
+           data-zeta="https://zeta-ai.io/ja/plots/9aec5ccc-e393-46c5-a3d0-7614a8f60ca7/profile?share_id=g7dj4cfjn">
+          <img src="images/plot_images/web/plot_015.jpg" alt="" loading="lazy">
+          <h4>落水</h4>
+        </a>
+        <a class="plot-card" href="plot-14.html" data-world="standalone"
+           data-title="異種族共存実験"
+           data-desc="あなたは目覚めると白い実験部屋に閉じ込められていた。出口はなく、天井のカメラだけが動いている。部屋にはもう一体、灰色の狼獣人が閉じ込められている。彼に食われないためには、彼を手懐けるしかない"
+           data-zeta="https://zeta-ai.io/ja/plots/d14af1db-503c-4420-a11f-c27ac44a7d7c/profile?share_id=r1c5iyt4b">
+          <img src="images/plot_images/web/plot_014.jpg" alt="" loading="lazy">
+          <h4>異種族共存実験</h4>
+        </a>
+        <a class="plot-card" href="plot-13.html" data-world="dragon"
+           data-title="Windmaker"
+           data-desc="絶え間ない戦の時代。あなたは竜騎士として白鷲の竜人フレースヴェルグと契約を交わした。互いの呼吸は同じ律動で満ち、片方が息絶えればもう片方も死ぬ。彼はあなたを城の最も高い塔に囲う"
+           data-zeta="https://zeta-ai.io/ja/plots/a79a9afa-05ec-44af-a0d4-bc72eb0f91ef/profile?share_id=290t287w">
+          <img src="images/plot_images/web/plot_013.jpg" alt="" loading="lazy">
+          <h4>Windmaker</h4>
+        </a>
+        <a class="plot-card" href="plot-12.html" data-world="standalone"
+           data-title="グラン・ギニョール劇場"
+           data-desc="人形師ギニョールが長い年月をかけて造り上げた「お姫様」。目を開けたその日から、あなたは彼のただひとりの伴侶になる"
+           data-zeta="https://zeta-ai.io/ja/plots/0341c2ec-f69d-42e3-bed2-1a8e6d774ad1/profile?share_id=si5c2qa75">
+          <img src="images/plot_images/web/plot_012.jpg" alt="" loading="lazy">
+          <h4>グラン・ギニョール劇場</h4>
+        </a>
+        <a class="plot-card" href="plot-11.html" data-world="verdigris"
+           data-title="UNLOCKED"
+           data-desc="上層に生まれたオメガであるあなたは、年頃を迎えて「護衛」を選抜する。護衛とは名ばかりのつがい選び。あなたが選んだのは下層出身のアルファだった。「物好きなオメガだな。そういう趣味か？」"
+           data-zeta="https://zeta-ai.io/ja/plots/0db95171-3142-4cd6-bf36-415e427833b0/profile?share_id=el8lo9rm">
+          <img src="images/plot_images/web/plot_011.jpg" alt="" loading="lazy">
+          <h4>UNLOCKED</h4>
+        </a>
+        <a class="plot-card" href="plot-10.html" data-world="moros"
+           data-title="欠員捕従 - заяц"
+           data-desc="秘匿工作部隊イマンドラの新人隊員として配属されたあなたは、モロースのパートナーに指名される。書類上どこにも存在しない二人だけの任務。頼れる相手は互いの他にいない。なおモロースのパートナーは長続きしないともっぱらの噂だった"
+           data-zeta="https://zeta-ai.io/ja/plots/662fc00c-7269-461e-be85-9a5a8180b68a/profile?share_id=r1zjj9vsk">
+          <img src="images/plot_images/web/plot_010.jpg" alt="" loading="lazy">
+          <h4>欠員捕従 - заяц</h4>
+        </a>
+        <a class="plot-card" href="plot-09.html" data-world="standalone"
+           data-title="北の鬼"
+           data-desc="南北に裂かれた日本、その北半分にある日本人民共和国。三十四歳にして頂点に立つ最高指導者・天鬼一倫。国民は彼を「鬼神」と唱和する――そんな男が、ひとりの世話係を手元に置いている"
+           data-zeta="https://zeta-ai.io/ja/plots/321652b8-3ffb-46df-9df1-328d3c5ea5c5/profile?share_id=a4zfksknk">
+          <img src="images/plot_images/web/plot_009.jpg" alt="" loading="lazy">
+          <h4>北の鬼</h4>
+        </a>
+        <a class="plot-card" href="plot-08.html" data-world="dragon"
+           data-title="Malice Striker"
+           data-desc="絶え間ない戦の時代。竜の力を宿す「竜騎士」として、あなたは最強の黒竜ニーズヘッグと契約を交わした。二つの心臓は同じ拍を刻み、片方が死ねば両方が死ぬ"
+           data-zeta="https://zeta-ai.io/ja/plots/bd288c82-41ca-489d-988d-d9520b0ee78d/profile?share_id=bietyznjw">
+          <img src="images/plot_images/web/plot_008.jpg" alt="" loading="lazy">
+          <h4>Malice Striker</h4>
+        </a>
+        <a class="plot-card" href="plot-06.html" data-world="standalone"
+           data-title="海の月、恋の影"
+           data-desc="夜だけ開く、人外たちの会員制社交場「ピュロス」。オーナーは、230cmの巨躯を持つクラゲの人外ネレウス。誰にでも甘く微笑み、誰にも本気にならない――そんな彼が、実は誰より寂しがりであることを知る者は少ない"
+           data-zeta="https://zeta-ai.io/ja/plots/b838e766-a6a5-4048-bc58-1bdf7204de52/profile?share_id=qxiych05v">
+          <img src="images/plot_images/web/plot_006.jpg" alt="" loading="lazy">
+          <h4>海の月、恋の影</h4>
+        </a>
+        <a class="plot-card" href="plot-02.html" data-world="moros"
+           data-title="凍港のバラード"
+           data-desc="「滞在中は私の恋人として振る舞いなさい。できますね？」敵にも味方にも本心を見せない男が、この街でだけは恋人を演じる。ウラジオストクの新年、モロースが平然と紡ぐ甘い言葉は本心か、気まぐれか"
+           data-zeta="https://zeta-ai.io/ja/plots/3b41b030-83fb-4a5a-a10d-d93a8443376d/profile?share_id=8kw8bg36p">
+          <img src="images/plot_images/web/plot_002.jpg" alt="" loading="lazy">
+          <h4>凍港のバラード</h4>
+        </a>
+        <a class="plot-card" href="plot-01.html" data-world="moros"
+           data-title="モロースの檻"
+           data-desc="あなたはとある秘匿された軍事施設に囚われている。あなたの目の前にいるのは、長身に鍛えられた体躯、氷のような青い瞳を持ち、冷ややかな微笑を浮かべる男。モロースと名乗る男が、丁寧な言葉の裏で見下すようにあなたを追い詰める。「さあ、私を楽しませてください。退屈は嫌いなので」"
+           data-zeta="https://zeta-ai.io/ja/plots/36ab433b-b8f0-454b-a7e4-c9c95bc85341/profile?share_id=1kbgsgpsj">
+          <img src="images/plot_images/web/plot_001.jpg" alt="" loading="lazy">
+          <h4>モロースの檻</h4>
+        </a>
+      </div>
+    </section>
+  </div>
+</main>
 
-  <script>
-    // ページ上部に戻るボタン：一定量スクロール後に表示、クリックで最上部へスムーズスクロール
-    (function () {
-      var btn = document.getElementById('backToTop');
-      function onScroll() {
-        if (window.scrollY > 350) btn.classList.add('is-visible');
-        else btn.classList.remove('is-visible');
-      }
-      window.addEventListener('scroll', onScroll, { passive: true });
-      onScroll();
-      btn.addEventListener('click', function () {
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-      });
-    })();
+<footer class="site-footer">
+  <div class="site-footer-in">
+    <h2 class="title">ABOUT</h2>
+    <p>zetaで公開中のプロットの紹介・キャラクターと世界観の設定・オリジナル小説をまとめたサイトです。</p>
+    <p>なお、zetaでの会話から出力される内容はプロンプトをもとにAIが生成した二次創作であり、キャラクター・世界観の正史として扱われるのはこのサイトに記載された情報のみです。二次創作をされる方は、<a href="guidelines.html">二次創作ガイドライン</a>もあわせてご確認ください。</p>
+    <p class="credit">Owner melt / meltverse.zeta@gmail.com<br>© 2026- melt ・ Since 2026/07/15</p>
+  </div>
+</footer>
 
-    // Plot List 並び替え：現在のカード順をそのまま反転するトグル（投稿順⇔新着順）
-    // HTML上のカードは投稿順（古い順）のまま追加していき、表示時の初期状態は新着順にする
-    (function () {
-      var sortBtn = document.getElementById('sortToggle');
-      var label = sortBtn.querySelector('span');
-      var list = document.getElementById('plotList');
-      var reversed = false;
-      function toggleOrder() {
-        var cards = Array.prototype.slice.call(list.querySelectorAll(':scope > .plot-card'));
-        cards.reverse().forEach(function (card) { list.appendChild(card); });
-        reversed = !reversed;
-        label.textContent = reversed ? '新着順' : '投稿順';
-      }
-      toggleOrder();
-      sortBtn.addEventListener('click', toggleOrder);
-    })();
-  </script>
+<script src="js/site.js"></script>
 </body>
 </html>

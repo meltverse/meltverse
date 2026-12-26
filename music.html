@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IMAGE SONGS ｜ MELT VERSE</title>
+<meta name="description" content="MELT VERSEのプロットのイメージソングを、歌詞といっしょに聴けます。">
+<meta name="theme-color" content="#0a0a0b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Shippori+Mincho+B1:wght@500&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="site-header-in">
+    <p class="logo"><a href="index.html">MELT VERSE</a></p>
+    <div class="icons">
+      <a href="https://x.com/meltverse_" aria-label="X" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.9 1.5h3.7l-8.1 9.2 9.5 12.6h-7.4l-5.8-7.6-6.7 7.6H.4l8.6-9.9L-.6 1.5H7l5.2 6.9 5.7-6.9Zm-1.3 19.4h2L6.9 3.5H4.7l12.9 17.4Z"/></svg></a>
+      <a href="https://zeta-ai.io/@meltverse__?share_id=ixyuq133m" aria-label="zeta" target="_blank" rel="noopener"><img src="images/zeta.png" alt=""></a>
+      <a href="https://suno.com/@meltverse_zeta" aria-label="SUNO" target="_blank" rel="noopener"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><ellipse cx="8.4" cy="18.4" rx="4.6" ry="3.5" transform="rotate(-20 8.4 18.4)"></ellipse><path d="M10.9 18V2h2c.3 3.300 2 4.700 3.800 6.300 2.600 2.300 3.200 5 1.300 8.300-.2.400-.8.200-.7-.3.500-2.900-.9-5-4.400-5.900V18z"></path></svg></a>
+    </div>
+    <nav class="menu" aria-label="メインメニュー">
+      <a href="index.html">PLOT</a>
+      <a href="music.html" aria-current="page">MUSIC</a>
+      <a href="fanworks.html">FAN WORKS</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="music">
+  <h1 class="title">IMAGE SONGS</h1>
+  <div class="switch">
+    <a href="music.html" aria-current="page">LISTEN</a>
+    <a href="cd.html">MINI CD</a>
+  </div>
+  <div class="music-grid">
+    <div>
+      <div class="jacket" id="jacket">
+        <img class="jacket-disc" id="disc" src="images/music/disc-whiteout-original.webp" alt="">
+        <img class="jacket-cover" id="cover" src="images/music/jacket-whiteout-original.jpg" alt="WHITEOUT ジャケット">
+      </div>
+      <h2 class="title song-title" id="songTitle">WHITEOUT</h2>
+      <div class="versions" id="versions">
+        <button type="button" aria-pressed="true">ORIGINAL</button>
+        <button type="button" aria-pressed="false">METAL</button>
+      </div>
+      <div class="player">
+        <button type="button" class="play" id="play" aria-label="再生"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 3.5v17l14-8.5z"/></svg></button>
+        <div class="seek">
+          <input id="seek" type="range" min="0" max="1000" value="0" aria-label="再生位置">
+          <div><span id="now">0:00</span><span id="total">-:--</span></div>
+        </div>
+      </div>
+      <p class="music-msg" id="musicMsg" role="status" hidden></p>
+      <a class="btn suno" id="suno" href="https://suno.com/@meltverse_zeta" target="_blank" rel="noopener"><span>SUNO</span>で聴く ↗</a>
+    </div>
+    <section class="lyrics">
+      <h2 class="title">LYRICS</h2>
+      <div class="lyrics-box" id="lyrics"></div>
+      <p>行を押すと、そこから再生します。</p>
+    </section>
+  </div>
+</div>
+
+<!-- この曲の物語（曲を選ぶと入れ替わる） -->
+<a class="story" id="story" href="plot-01.html">
+  <img class="story-bg" id="storyBg" src="images/plot_001/web/worldimage.jpg" alt="">
+  <span class="story-in">
+    <img id="storyPoster" src="images/plot_images/web/plot_001.jpg" alt="">
+    <span>
+      <span>この曲の物語</span>
+      <span class="title" id="storyTitle">モロースの檻</span>
+      <span id="storyQuote">「さあ、私を楽しませてください」</span>
+      <span class="more">プロットを読む →</span>
+    </span>
+  </span>
+</a>
+
+<section class="tracks">
+  <h2 class="title">TRACK LIST</h2>
+  <div class="track-list" id="tracks">
+    <button type="button" class="track" data-song="whiteout" aria-pressed="true"><img src="images/music/jacket-whiteout-original.jpg" alt=""><span><b>WHITEOUT</b>モロースの檻</span></button>
+    <button type="button" class="track" data-song="shadow" aria-pressed="false"><img src="images/music/jacket-shadow-original.jpg" alt=""><span><b>LIKE A SHADOW IN THE DARK</b>Shadow in the Dark</span></button>
+    <button type="button" class="track" data-song="cage" aria-pressed="false"><img src="images/music/jacket-cage-original.jpg" alt=""><span><b>A CAGE OF WIND</b>Windmaker</span></button>
+    <button type="button" class="track" data-song="nest" aria-pressed="false"><img src="images/music/jacket-nest-original.jpg" alt=""><span><b>A NEST OF ASH</b>Malice Striker</span></button>
+    <button type="button" class="track" data-song="deadlock" aria-pressed="false"><img src="images/music/jacket-deadlock-original.jpg" alt=""><span><b>DEADLOCK</b>UNLOCKED / LOCKDOWN</span></button>
+  </div>
+  <div class="btn-row"><a class="btn" href="cd.html">ミニCDを作る</a></div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="site-footer-in">
+    <p class="credit">Owner melt / meltverse.zeta@gmail.com<br>© 2026- melt ・ Since 2026/07/15</p>
+  </div>
+</footer>
+
+<script src="js/site.js"></script>
+<script src="js/songs.js"></script>
+<script src="js/music.js"></script>
+</body>
+</html>

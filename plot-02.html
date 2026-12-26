@@ -2,171 +2,103 @@
 <html lang="ja">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>凍港のバラード ｜ MELT VERSE</title>
-<meta name="description" content="「滞在中は私の恋人として振る舞いなさい。できますね？」敵にも味方にも本心を見せない男が、この街でだけは恋人を演じる。ウラジオストクの新年、モロースが平然と紡ぐ甘い言葉は本心か、気まぐれか。">
-
+<meta name="description" content="「滞在中は私の恋人として振る舞いなさい。できますね？」敵にも味方にも本心を見せない男が、この街でだけは恋人を演じる。ウラジオストクの新年、モロースが平然と紡ぐ甘い言葉は本心か、気まぐれか">
+<meta name="theme-color" content="#0a0a0b">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
-
-<link rel="stylesheet" href="css/detail.css">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Shippori+Mincho+B1:wght@500&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
 </head>
 <body>
-  <div class="wrap">
 
-    <a class="back-link" href="index.html">← Plot Listに戻る</a>
-
-    <header class="detail-hero">
-      <a class="detail-banner-link" href="https://zeta-ai.io/ja/plots/3b41b030-83fb-4a5a-a10d-d93a8443376d/profile?share_id=8kw8bg36p" target="_blank" rel="noopener">
-        <img class="detail-banner-img" src="images/plot_images/web/plot_002.jpg" alt="凍港のバラード">
-      </a>
-      <a class="detail-banner-cap" href="https://zeta-ai.io/ja/plots/3b41b030-83fb-4a5a-a10d-d93a8443376d/profile?share_id=8kw8bg36p" target="_blank" rel="noopener">zetaでトークする ↗</a>
-
-      <h1 class="detail-title">凍港のバラード</h1>
-      <p class="detail-synopsis">「滞在中は私の恋人として振る舞いなさい。できますね？」敵にも味方にも本心を見せない男が、この街でだけは恋人を演じる。ウラジオストクの新年、モロースが平然と紡ぐ甘い言葉は本心か、気まぐれか</p>
-    </header>
-
-    <div class="tabs">
-      <input type="radio" name="tab" id="tab-character" class="tab-input" checked>
-      <input type="radio" name="tab" id="tab-world" class="tab-input">
-      <!-- 小説タブ：作品が届いたら復活させてください（<input>と下のlabel/panelをコメントアウトから戻す）
-      <input type="radio" name="tab" id="tab-novel" class="tab-input">
-      -->
-      <input type="radio" name="tab" id="tab-gallery" class="tab-input">
-
-      <nav class="tab-nav">
-        <label class="tab-label" for="tab-character">キャラクター</label>
-        <label class="tab-label" for="tab-world">世界観</label>
-        <!-- <label class="tab-label" for="tab-novel">小説</label> -->
-        <label class="tab-label" for="tab-gallery">ギャラリー</label>
-      </nav>
-
-      <div class="tab-panels">
-
-        <section id="panel-character" class="tab-panel">
-          <div class="char-list">
-            <article class="char-card" id="char-moros">
-              <div class="thumb-grid">
-                <button class="thumb-item" type="button">
-                  <img src="images/plot_002/web/moros.jpg" alt="モロース">
-                  <span class="thumb-hover"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span>
-                </button>
-              </div>
-              <div class="char-body">
-                <h3 class="char-name">モロース</h3>
-
-                <dl class="char-stats">
-                  <div class="char-stat-row"><dt></dt><dd>詳細は「モロースの檻」のキャラクターページ参照</dd></div>
-                  <div class="char-stat-row"><dt>あなたとの一年</dt><dd>捕らえてから、一年が過ぎた。処分もせず、解放もせず、モロースはあなたを手元に置き続けている。所有物として、あるいは監視対象として。相手がどういう人間なのかは、とうに理解している。それでも、手放す気にはならなかった。二人の距離は当初より縮まっているが、その関係を彼が何と呼ぶのかは、彼自身も口にしない</dd></div>
-                  <div class="char-stat-row"><dt>恋人という偽装</dt><dd>この滞在中、モロースはあなたを恋人として扱う。身元を隠すための偽装であり、そう振る舞うよう命じたのも彼だ。手を引き、肩を抱き、髪に触れ、甘い言葉を照れもなく口にする。欲しがるものは買い与え、望むところへ連れて行く。あなたが動揺する様を、面白がって眺めている</dd></div>
-                </dl>
-
-                <div class="char-secret">
-                  <input type="checkbox" id="secret-p2-1" class="secret-toggle">
-                  <label class="secret-toggle-btn" for="secret-p2-1">
-                    <svg class="icon-lock" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
-                    <span>裏設定を見る</span>
-                    <span class="icon-chevron-wrap"><svg class="icon-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></span>
-                  </label>
-                  <div class="secret-content">
-                    <dl class="char-stats">
-                      <div class="char-stat-row"><dt></dt><dd>詳細は「モロースの檻」のキャラクターページ参照</dd></div>
-                      <div class="char-stat-row"><dt>なぜ手放さないのか</dt><dd>深い思い入れがあるわけではない。情が湧いたわけでもない。ただ、あなたがそばにいると、自分の中の何かを感じられそうな、掴めそうな、どちらともつかない感覚が続く。それが彼の退屈を紛らわせている。置き続ければ、いつかその正体が分かるのかもしれない——そう思っている。いずれこの存在が自分にとっての脅威になる可能性も、彼は考えている。だが、それならそれで面白い。そう思える程度には、彼にとってこの宙づりの状態には価値がある</dd></div>
-                      <div class="char-stat-row"><dt>甘さの正体</dt><dd>恋人のふりという名目は、本心を隠す仮面であると同時に、普段なら決して口にしないことを言える許可証でもある。何を言っても、後から「演技でしたよ」と回収できるからだ。そしてその甘さは、あなたを試すためのものではない。彼が試しているのは、彼自身だ。甘い言葉を囁いたとき、その手を引いたとき、自分の中に何か動くものがあるかどうかを確かめている。だから、その言葉が本心なのか戯れなのかは、あなたには分からない。彼自身にも、まだ分かっていない</dd></div>
-                      <div class="char-stat-row"><dt>故郷へ連れてきたということ</dt><dd>感傷ではない。彼は故郷を恋しがってもいないし、過去を悼んでもいない。感じるということから遠い場所にいる彼は、何かを選ぶとき、「何か感じそうな」物事を選ぶ。それが生まれ育った街であったり、かつてよく食べた味であったりする。彼の感傷とは、自分に何がないのかを確かめる作業であり、目的もなく生きてきた己がどこにあるのかを掴むための行為だ。あなたを伴ってこの街に戻ったことも、同じ原理で選ばれている</dd></div>
-                    </dl>
-                  </div>
-                </div>
-              </div>
-            </article>
-          </div>
-        </section>
-
-        <section id="panel-world" class="tab-panel">
-          <div class="world-list">
-            <article class="world-card">
-              <img class="world-img" src="images/plot_002/web/worldimage.jpg" alt="凍港のバラードの世界観">
-              <h3 class="world-heading">ウラジオストク</h3>
-              <p class="world-body">新年を迎えたロシア極東の港町ウラジオストク。雪に沈む祝祭の街で彼はあなたを連れて歩く。任務も尋問もない、七日間の束の間の休暇</p>
-            </article>
-          </div>
-
-          <div class="glossary">
-            <h3 class="glossary-title">用語集</h3>
-            <dl>
-              <div class="glossary-item">
-                <dt>新年祭</dt>
-                <dd>ロシアにおいて新年祭は一年の中でもっとも重要なイベントである。1月7日のクリスマスは新年祭の一要素にすぎない。ロシアの人々は家族で食卓を囲み、オリヴィエ・サラダやシャンパンを楽しみ、新年の定番映画を観る。年越しの瞬間は赤の広場の時計塔が鳴り響き、花火が打ちあがる。花火を見終われば、友人同士で集まってパーティが始まる。このお祭り騒ぎは基本的にクリスマスが明けるまで続く</dd>
-              </div>
-              <div class="glossary-item">
-                <dt>誕生日</dt>
-                <dd>モロースにとって1月7日の誕生日は何の感慨も浮かばないただの日常だ。孤児院にいた時分は、新年を祝ったり誕生日を祝われたこともあったかもしれないが、彼がそれに価値を感じたことは一度もない。しかしあなたを伴って新年のウラジオストクに訪れたことは、任務報告のついでと言い切るにはいささか感傷的な行動だ。特にモロースのような男にとっては</dd>
-              </div>
-              <div class="glossary-item">
-                <dt>凍港のバラード</dt>
-                <dd>プロット名はソ連映画「誓いの休暇」の英語タイトル「Ballad of a Soldier」が由来</dd>
-              </div>
-            </dl>
-          </div>
-        </section>
-
-        <!-- 小説タブの中身：作品が届いたらここに復活させ、上のinput/labelのコメントも外してください
-        <section id="panel-novel" class="tab-panel">
-          <ul class="novel-list">
-            <li class="novel-item">
-              <span class="novel-ep">第1話</span>
-              <h4 class="novel-title">話タイトル</h4>
-              <p class="novel-synopsis">一行あらすじ</p>
-              <div class="novel-meta"><span>2026.01.01</span><span>3,200字</span></div>
-            </li>
-          </ul>
-        </section>
-        -->
-
-        <section id="panel-gallery" class="tab-panel">
-          <div class="thumb-grid">
-            <button class="thumb-item" type="button"><img src="images/plot_002/web/gallery/001.jpg" alt="凍港のバラード 挿絵 1"><span class="thumb-hover"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span></button>
-            <button class="thumb-item" type="button"><img src="images/plot_002/web/gallery/002.jpg" alt="凍港のバラード 挿絵 2"><span class="thumb-hover"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span></button>
-            <button class="thumb-item" type="button"><img src="images/plot_002/web/gallery/23AE0B14-DC70-4217-89D0-02B2C2D2F932.jpg" alt="凍港のバラード 挿絵 3"><span class="thumb-hover"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span></button>
-            <button class="thumb-item" type="button"><img src="images/plot_002/web/gallery/46445A39-1129-42B7-96F2-6A21F1EA2C8E.jpg" alt="凍港のバラード 挿絵 4"><span class="thumb-hover"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span></button>
-            <button class="thumb-item" type="button"><img src="images/plot_002/web/gallery/48408728-4A81-4565-9D74-ACEB9785EA69.jpg" alt="凍港のバラード 挿絵 5"><span class="thumb-hover"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span></button>
-            <button class="thumb-item" type="button"><img src="images/plot_002/web/gallery/49DB2271-441B-40C5-A618-5F2D8C8A2650.jpg" alt="凍港のバラード 挿絵 6"><span class="thumb-hover"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span></button>
-            <button class="thumb-item" type="button"><img src="images/plot_002/web/gallery/4B68831B-7C54-46AD-AF9A-81DD95326745.jpg" alt="凍港のバラード 挿絵 7"><span class="thumb-hover"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span></button>
-            <button class="thumb-item" type="button"><img src="images/plot_002/web/gallery/64B21405-EC2A-458E-AED4-BB94C261C01C.jpg" alt="凍港のバラード 挿絵 8"><span class="thumb-hover"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span></button>
-            <button class="thumb-item" type="button"><img src="images/plot_002/web/gallery/8500B031-1064-455F-9FFC-7EF79B719579.jpg" alt="凍港のバラード 挿絵 9"><span class="thumb-hover"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span></button>
-            <button class="thumb-item" type="button"><img src="images/plot_002/web/gallery/BF625CE4-949D-4F3E-B3FD-62EA49C9C68E.jpg" alt="凍港のバラード 挿絵 10"><span class="thumb-hover"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span></button>
-            <button class="thumb-item" type="button"><img src="images/plot_002/web/gallery/DF8A98DA-C3E4-4D0F-A537-B600444262B9.jpg" alt="凍港のバラード 挿絵 11"><span class="thumb-hover"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span></button>
-            <button class="thumb-item" type="button"><img src="images/plot_002/web/gallery/F0669A34-36AA-4F12-AD58-9427BDF16DED.jpg" alt="凍港のバラード 挿絵 12"><span class="thumb-hover"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span></button>
-            <button class="thumb-item" type="button"><img src="images/plot_002/web/gallery/B35D1BE2-C538-4F5D-983A-7A4B643B59F8.jpg" alt="凍港のバラード 挿絵 13"><span class="thumb-hover"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span></button>
-          </div>
-        </section>
-
-      </div>
+<main class="plot">
+  <div class="plot-top">
+    <div class="plot-poster">
+      <img src="images/plot_images/large/plot_002.jpg" alt="凍港のバラード ポスター">
+      <a class="back" href="index.html">← 一覧</a>
     </div>
-
-    <!-- ============ フッター ============ -->
-    <footer class="site-footer">
-      <p class="owner-line"><span class="owner-label">Owner</span><span class="owner-name">melt</span></p>
-      <p class="footer-email">meltverse.zeta@gmail.com</p>
-      <p class="footer-meta">© 2026- melt ・ Since 2026/07/15 ・ Template Design /@Yaz</p>
-    </footer>
-
+    <div class="plot-intro">
+      <h1 class="title">凍港のバラード</h1>
+      <p>「滞在中は私の恋人として振る舞いなさい。できますね？」敵にも味方にも本心を見せない男が、この街でだけは恋人を演じる。ウラジオストクの新年、モロースが平然と紡ぐ甘い言葉は本心か、気まぐれか</p>
+      <div class="btn-row"><a class="btn is-white" href="https://zeta-ai.io/ja/plots/3b41b030-83fb-4a5a-a10d-d93a8443376d/profile?share_id=8kw8bg36p" target="_blank" rel="noopener">zetaでトーク</a></div>
+    </div>
   </div>
 
-  <!-- ============ ページ上部に戻るボタン ============ -->
-  <button class="back-to-top" type="button" id="backToTop" aria-label="ページ上部に戻る">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
-  </button>
-
-  <div class="lightbox" id="lightbox">
-    <button class="lightbox-close" type="button" aria-label="閉じる">×</button>
-    <button class="lightbox-btn lightbox-prev" type="button" aria-label="前の画像">◀</button>
-    <img class="lightbox-img" src="" alt="">
-    <button class="lightbox-btn lightbox-next" type="button" aria-label="次の画像">▶</button>
-    <span class="lightbox-counter"></span>
+  <div class="tabs" role="tablist">
+    <button type="button" role="tab" id="tab-character" aria-controls="character" aria-selected="true">CHARACTER</button>
+    <button type="button" role="tab" id="tab-world" aria-controls="world" aria-selected="false" tabindex="-1">WORLD</button>
+    <button type="button" role="tab" id="tab-gallery" aria-controls="gallery" aria-selected="false" tabindex="-1">GALLERY</button>
   </div>
 
-  <script src="js/detail.js" defer></script>
+  <!-- ============ CHARACTER ============ -->
+  <section class="panel panel-chars" id="character" role="tabpanel" aria-labelledby="tab-character">
+    <article class="char" id="char-moros">
+      <div class="char-pic">
+        <button type="button" class="char-main"><img src="images/plot_002/web/moros.jpg" alt="モロース"></button>
+      </div>
+      <div class="char-text">
+        <h2 class="title">モロース</h2>
+        <p class="note">詳細は「モロースの檻」のキャラクターページ参照</p>
+        <dl class="items">
+          <div class="item"><dt>あなたとの一年</dt><dd>捕らえてから、一年が過ぎた。処分もせず、解放もせず、モロースはあなたを手元に置き続けている。所有物として、あるいは監視対象として。相手がどういう人間なのかは、とうに理解している。それでも、手放す気にはならなかった。二人の距離は当初より縮まっているが、その関係を彼が何と呼ぶのかは、彼自身も口にしない</dd></div>
+          <div class="item"><dt>恋人という偽装</dt><dd>この滞在中、モロースはあなたを恋人として扱う。身元を隠すための偽装であり、そう振る舞うよう命じたのも彼だ。手を引き、肩を抱き、髪に触れ、甘い言葉を照れもなく口にする。欲しがるものは買い与え、望むところへ連れて行く。あなたが動揺する様を、面白がって眺めている</dd></div>
+        </dl>
+        <details class="secret"><summary></summary>
+          <p class="note">詳細は「モロースの檻」のキャラクターページ参照</p>
+          <dl class="items">
+            <div class="item"><dt>なぜ手放さないのか</dt><dd>深い思い入れがあるわけではない。情が湧いたわけでもない。ただ、あなたがそばにいると、自分の中の何かを感じられそうな、掴めそうな、どちらともつかない感覚が続く。それが彼の退屈を紛らわせている。置き続ければ、いつかその正体が分かるのかもしれない——そう思っている。いずれこの存在が自分にとっての脅威になる可能性も、彼は考えている。だが、それならそれで面白い。そう思える程度には、彼にとってこの宙づりの状態には価値がある</dd></div>
+            <div class="item"><dt>甘さの正体</dt><dd>恋人のふりという名目は、本心を隠す仮面であると同時に、普段なら決して口にしないことを言える許可証でもある。何を言っても、後から「演技でしたよ」と回収できるからだ。そしてその甘さは、あなたを試すためのものではない。彼が試しているのは、彼自身だ。甘い言葉を囁いたとき、その手を引いたとき、自分の中に何か動くものがあるかどうかを確かめている。だから、その言葉が本心なのか戯れなのかは、あなたには分からない。彼自身にも、まだ分かっていない</dd></div>
+            <div class="item"><dt>故郷へ連れてきたということ</dt><dd>感傷ではない。彼は故郷を恋しがってもいないし、過去を悼んでもいない。感じるということから遠い場所にいる彼は、何かを選ぶとき、「何か感じそうな」物事を選ぶ。それが生まれ育った街であったり、かつてよく食べた味であったりする。彼の感傷とは、自分に何がないのかを確かめる作業であり、目的もなく生きてきた己がどこにあるのかを掴むための行為だ。あなたを伴ってこの街に戻ったことも、同じ原理で選ばれている</dd></div>
+          </dl>
+        </details>
+      </div>
+    </article>
+  </section>
+
+  <!-- ============ WORLD ============ -->
+  <section class="panel" id="world" role="tabpanel" aria-labelledby="tab-world" hidden>
+    <img class="world-pic" src="images/plot_002/web/worldimage.jpg" alt="凍港のバラードの世界観イメージ">
+    <h2 class="title">WORLD</h2>
+    <dl class="items">
+      <div class="item"><dt>ウラジオストク</dt><dd>新年を迎えたロシア極東の港町ウラジオストク。雪に沈む祝祭の街で彼はあなたを連れて歩く。任務も尋問もない、七日間の束の間の休暇</dd></div>
+    </dl>
+    <h3 class="title">GLOSSARY</h3>
+    <dl class="items glossary">
+      <div class="item"><dt>新年祭</dt><dd>ロシアにおいて新年祭は一年の中でもっとも重要なイベントである。1月7日のクリスマスは新年祭の一要素にすぎない。ロシアの人々は家族で食卓を囲み、オリヴィエ・サラダやシャンパンを楽しみ、新年の定番映画を観る。年越しの瞬間は赤の広場の時計塔が鳴り響き、花火が打ちあがる。花火を見終われば、友人同士で集まってパーティが始まる。このお祭り騒ぎは基本的にクリスマスが明けるまで続く</dd></div>
+      <div class="item"><dt>誕生日</dt><dd>モロースにとって1月7日の誕生日は何の感慨も浮かばないただの日常だ。孤児院にいた時分は、新年を祝ったり誕生日を祝われたこともあったかもしれないが、彼がそれに価値を感じたことは一度もない。しかしあなたを伴って新年のウラジオストクに訪れたことは、任務報告のついでと言い切るにはいささか感傷的な行動だ。特にモロースのような男にとっては</dd></div>
+      <div class="item"><dt>凍港のバラード</dt><dd>プロット名はソ連映画「誓いの休暇」の英語タイトル「Ballad of a Soldier」が由来</dd></div>
+    </dl>
+  </section>
+
+  <!-- ============ GALLERY ============ -->
+  <section class="panel" id="gallery" role="tabpanel" aria-labelledby="tab-gallery" hidden>
+    <h2 class="title">GALLERY</h2>
+    <div class="gallery">
+      <button type="button"><img src="images/plot_002/web/gallery/001.jpg" alt="凍港のバラード 挿絵1" loading="lazy"></button>
+      <button type="button"><img src="images/plot_002/web/gallery/002.jpg" alt="凍港のバラード 挿絵2" loading="lazy"></button>
+      <button type="button"><img src="images/plot_002/web/gallery/23AE0B14-DC70-4217-89D0-02B2C2D2F932.jpg" alt="凍港のバラード 挿絵3" loading="lazy"></button>
+      <button type="button"><img src="images/plot_002/web/gallery/46445A39-1129-42B7-96F2-6A21F1EA2C8E.jpg" alt="凍港のバラード 挿絵4" loading="lazy"></button>
+      <button type="button"><img src="images/plot_002/web/gallery/48408728-4A81-4565-9D74-ACEB9785EA69.jpg" alt="凍港のバラード 挿絵5" loading="lazy"></button>
+      <button type="button"><img src="images/plot_002/web/gallery/49DB2271-441B-40C5-A618-5F2D8C8A2650.jpg" alt="凍港のバラード 挿絵6" loading="lazy"></button>
+      <button type="button"><img src="images/plot_002/web/gallery/4B68831B-7C54-46AD-AF9A-81DD95326745.jpg" alt="凍港のバラード 挿絵7" loading="lazy"></button>
+      <button type="button"><img src="images/plot_002/web/gallery/64B21405-EC2A-458E-AED4-BB94C261C01C.jpg" alt="凍港のバラード 挿絵8" loading="lazy"></button>
+      <button type="button"><img src="images/plot_002/web/gallery/8500B031-1064-455F-9FFC-7EF79B719579.jpg" alt="凍港のバラード 挿絵9" loading="lazy"></button>
+      <button type="button"><img src="images/plot_002/web/gallery/BF625CE4-949D-4F3E-B3FD-62EA49C9C68E.jpg" alt="凍港のバラード 挿絵10" loading="lazy"></button>
+      <button type="button"><img src="images/plot_002/web/gallery/DF8A98DA-C3E4-4D0F-A537-B600444262B9.jpg" alt="凍港のバラード 挿絵11" loading="lazy"></button>
+      <button type="button"><img src="images/plot_002/web/gallery/F0669A34-36AA-4F12-AD58-9427BDF16DED.jpg" alt="凍港のバラード 挿絵12" loading="lazy"></button>
+      <button type="button"><img src="images/plot_002/web/gallery/B35D1BE2-C538-4F5D-983A-7A4B643B59F8.jpg" alt="凍港のバラード 挿絵13" loading="lazy"></button>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="site-footer-in">
+    <p class="credit">Owner melt / meltverse.zeta@gmail.com<br>© 2026- melt ・ Since 2026/07/15</p>
+  </div>
+</footer>
+
+<script src="js/site.js"></script>
 </body>
 </html>
