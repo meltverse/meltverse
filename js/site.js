@@ -1,7 +1,7 @@
 /* MELT VERSE ― サイト共通のスクリプト
    1. トップ：大きなポスターの切り替え、NEW / WORLD の並べ替え
    2. プロットページ：タブ、キャラクター、キャラクター画像の切り替え
-   3. MINI CD：お店の切り替え
+   3. MUSIC：曲を選ぶ棚、MINI CDのPDFボタン
    4. 画像の拡大表示 */
 (() => {
   const $ = (sel, root = document) => root.querySelector(sel);
@@ -25,21 +25,89 @@
   };
 
   /* ============ 1. トップ ============ */
+  // 横に流れる列を、選んだものが真ん中に来るように動かす
+  const calm = matchMedia('(prefers-reduced-motion: reduce)');
+  const center = (row, el) => row.scrollTo({
+    left: el.offsetLeft - row.clientWidth / 2 + el.offsetWidth / 2,
+    behavior: calm.matches ? 'auto' : 'smooth',
+  });
+
   const hero = $('.hero');
   if (hero) {
-    const picks = $$('.hero-picks button');
-    picks.forEach((b) => b.addEventListener('click', () => {
-      const card = $(`.plot-card[href="${b.dataset.plot}"]`);
-      const title = $('h2', hero);
-      const poster = $('.hero-poster img', hero);
-      title.replaceChildren(...withRuby(card.dataset.title));
-      $('p', hero).replaceChildren(...withRuby(card.dataset.desc));
-      poster.src = b.dataset.poster;
-      poster.alt = card.dataset.title.replace(/｜|《[^》]*》/g, '');
-      $('.hero-read', hero).href = b.dataset.plot;
-      $('.hero-talk', hero).href = card.dataset.zeta;
-      press(picks, b);
+    const WAIT = 6000; // 自動で切り替わる間隔（ミリ秒）
+    const plots = $$('.plot-card').map((card) => ({
+      ...card.dataset,
+      href: card.getAttribute('href'),
+      thumb: $('img', card).getAttribute('src'),
+      poster: $('img', card).getAttribute('src').replace('/web/', '/large/'),
+      name: card.dataset.title.replace(/｜|《[^》]*》/g, ''),
     }));
+    const row = $('.hero-picks', hero);
+    const picks = plots.map((p, i) => {
+      const b = document.createElement('button');
+      const img = document.createElement('img');
+      b.type = 'button';
+      b.setAttribute('aria-label', p.name);
+      b.addEventListener('click', () => { setAuto(false); show(i); });
+      img.alt = '';
+      img.loading = 'lazy';
+      img.src = p.thumb;
+      b.append(img);
+      return b;
+    });
+    row.append(...picks);
+
+    const frame = $('.hero-poster', hero);
+    const autoButton = $('.hero-auto', hero);
+    let at = 0;
+    let timer;
+
+    const mark = () => {
+      press(picks, picks[at]);
+      $('.hero-pos', hero).textContent = `${at + 1} / ${plots.length}`;
+    };
+
+    async function show(i) {
+      i = (i + plots.length) % plots.length;
+      if (i === at) return;
+      at = i;
+      const p = plots[i];
+      $('h2', hero).replaceChildren(...withRuby(p.title));
+      $('p', hero).replaceChildren(...withRuby(p.desc));
+      $('.hero-read', hero).href = p.href;
+      $('.hero-talk', hero).href = p.zeta;
+      mark();
+      center(row, picks[i]);
+
+      // 新しいポスターは、読み込めてから前のポスターの上に重ねる
+      const img = new Image();
+      img.alt = p.name;
+      img.className = 'is-new';
+      img.src = p.poster;
+      try { await img.decode(); } catch { img.src = p.thumb; }
+      if (at !== i) return;
+      const old = $$('img', frame);
+      old.slice(0, -1).forEach((e) => e.remove());
+      old.at(-1).alt = '';
+      frame.append(img);
+      if (timer) new Image().src = plots[(i + 1) % plots.length].poster;
+    }
+
+    function setAuto(on) {
+      clearInterval(timer);
+      timer = on ? setInterval(() => {
+        // 別のタブを見ている間や、ポスターより下を読んでいる間は切り替えない
+        if (!document.hidden && hero.getBoundingClientRect().bottom > 0) show(at + 1);
+      }, WAIT) : 0;
+      autoButton.setAttribute('aria-label', on ? '自動の切り替えを止める' : '自動で切り替える');
+      $('path', autoButton).setAttribute('d', on ? 'M6 4h4.5v16H6zM13.5 4H18v16h-4.5z' : 'M7 3.5v17l14-8.5z');
+    }
+
+    $('.hero-prev', hero).addEventListener('click', () => { setAuto(false); show(at - 1); });
+    $('.hero-next', hero).addEventListener('click', () => { setAuto(false); show(at + 1); });
+    autoButton.addEventListener('click', () => setAuto(!timer));
+    mark();
+    setAuto(!calm.matches); // 動きを減らす設定の端末では、はじめから止めておく
   }
 
   const list = $('#plotList');
@@ -113,21 +181,47 @@
     }));
   });
 
-  /* ============ 3. MINI CD ============ */
-  const shops = $$('.shops button');
-  shops.forEach((b) => b.addEventListener('click', () => {
-    press(shops, b);
-    const d = b.dataset;
-    $('#shopItem').textContent = d.item;
-    $('#shopJan').textContent = d.jan;
-    $('#sizeCard').textContent = d.card;
-    $('#sizeBack').textContent = d.back;
-    $$('.size-disc').forEach((e) => { e.textContent = d.disc; });
-    $$('.pdf-row a').forEach((a) => {
-      a.href = `print/${a.dataset.song}-${d.shop}.pdf`;
-      a.setAttribute('aria-label', `${a.dataset.name}のPDF（${b.textContent.trim()}用）`);
+  /* ============ 3. MUSIC ============ */
+  const shelf = $('.shelf');
+  if (shelf) {
+    const row = $('.shelf-list', shelf);
+    const songs = $$('button', row);
+    const more = $('.shelf-more', shelf);
+    const open = (on) => {
+      shelf.classList.toggle('is-all', on);
+      more.setAttribute('aria-expanded', on);
+      more.textContent = on ? '閉じる' : `すべて見る（${songs.length}曲）`;
+    };
+    more.addEventListener('click', () => open(!shelf.classList.contains('is-all')));
+    // 曲が選ばれたら、一覧を閉じてその曲を見せる（LISTENでは music.js が知らせてくる）
+    shelf.addEventListener('songpick', (e) => {
+      press(songs, e.detail);
+      open(false);
+      center(row, e.detail);
     });
-  }));
+
+    // MINI CD：選んだ曲に合わせて、お店ごとのPDFボタンを入れ替える
+    const title = $('#pdfTitle');
+    if (title) {
+      songs.forEach((b) => b.addEventListener('click', () => {
+        const name = $('span', b).textContent;
+        title.textContent = name;
+        $$('.shop').forEach((shop) => {
+          const file = `print/${b.dataset.song}-${shop.dataset.shop}.pdf`;
+          const label = `${name} ${shop.dataset.name}のPDFを`;
+          const save = $('.shop-save', shop);
+          $('.shop-head img', shop).src = `images/print/${b.dataset.song}-${shop.dataset.shop}.jpg`;
+          // サムネと「表示」ボタンは、どちらもPDFを開く
+          $$('.shop-view', shop).forEach((a) => { a.href = file; });
+          $('.btn.shop-view', shop).setAttribute('aria-label', `${label}表示`);
+          save.href = file;
+          save.download = `${name}_${shop.dataset.name}.pdf`;
+          save.setAttribute('aria-label', `${label}ダウンロード`);
+        });
+        shelf.dispatchEvent(new CustomEvent('songpick', { detail: b }));
+      }));
+    }
+  }
 
   /* ============ 4. 画像の拡大表示 ============ */
   const zooms = $$('.gallery button, .char-main');

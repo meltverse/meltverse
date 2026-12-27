@@ -23,6 +23,7 @@
     <nav class="menu" aria-label="メインメニュー">
       <a href="index.html">PLOT</a>
       <a href="music.html" aria-current="page">MUSIC</a>
+      <a href="goods.html">GOODS</a>
       <a href="fanworks.html">FAN WORKS</a>
     </nav>
   </div>
@@ -31,17 +32,26 @@
 <main>
 <div class="music">
   <h1 class="title">IMAGE SONGS</h1>
-  <div class="switch">
-    <a href="music.html" aria-current="page">LISTEN</a>
-    <a href="cd.html">MINI CD</a>
-  </div>
+  <section class="shelf">
+    <div class="shelf-head">
+      <h2 class="title">TRACK LIST</h2>
+      <button type="button" class="shelf-more" aria-expanded="false">すべて見る（5曲）</button>
+    </div>
+    <div class="shelf-list">
+      <button type="button" data-song="deadlock" aria-pressed="true"><img src="images/music/jacket-deadlock-original.jpg" alt=""><span>DEADLOCK</span></button>
+      <button type="button" data-song="shadow" aria-pressed="false"><img src="images/music/jacket-shadow-original.jpg" alt=""><span>LIKE A SHADOW IN THE DARK</span></button>
+      <button type="button" data-song="nest" aria-pressed="false"><img src="images/music/jacket-nest-original.jpg" alt=""><span>A NEST OF ASH</span></button>
+      <button type="button" data-song="cage" aria-pressed="false"><img src="images/music/jacket-cage-original.jpg" alt=""><span>A CAGE OF WIND</span></button>
+      <button type="button" data-song="whiteout" aria-pressed="false"><img src="images/music/jacket-whiteout-original.jpg" alt=""><span>WHITEOUT</span></button>
+    </div>
+  </section>
   <div class="music-grid">
     <div>
       <div class="jacket" id="jacket">
-        <img class="jacket-disc" id="disc" src="images/music/disc-whiteout-original.webp" alt="">
-        <img class="jacket-cover" id="cover" src="images/music/jacket-whiteout-original.jpg" alt="WHITEOUT ジャケット">
+        <img class="jacket-disc" id="disc" src="images/music/disc-deadlock-original.webp" alt="">
+        <img class="jacket-cover" id="cover" src="images/music/jacket-deadlock-original.jpg" alt="DEADLOCK ジャケット">
       </div>
-      <h2 class="title song-title" id="songTitle">WHITEOUT</h2>
+      <h2 class="title song-title" id="songTitle">DEADLOCK</h2>
       <div class="versions" id="versions">
         <button type="button" aria-pressed="true">ORIGINAL</button>
         <button type="button" aria-pressed="false">METAL</button>
@@ -65,30 +75,20 @@
 </div>
 
 <!-- この曲の物語（曲を選ぶと入れ替わる） -->
-<a class="story" id="story" href="plot-01.html">
-  <img class="story-bg" id="storyBg" src="images/plot_001/web/worldimage.jpg" alt="">
+<a class="story" id="story" href="plot-11.html">
+  <img class="story-bg" id="storyBg" src="images/plot_011/web/worldimage.jpg" alt="">
   <span class="story-in">
-    <img id="storyPoster" src="images/plot_images/web/plot_001.jpg" alt="">
+    <img id="storyPoster" src="images/plot_images/web/plot_011.jpg" alt="">
     <span>
       <span>この曲の物語</span>
-      <span class="title" id="storyTitle">モロースの檻</span>
-      <span id="storyQuote">「さあ、私を楽しませてください」</span>
+      <span class="title" id="storyTitle">UNLOCKED</span>
+      <span id="storyQuote">「物好きなオメガだな。そういう趣味か？」</span>
       <span class="more">プロットを読む →</span>
     </span>
   </span>
 </a>
 
-<section class="tracks">
-  <h2 class="title">TRACK LIST</h2>
-  <div class="track-list" id="tracks">
-    <button type="button" class="track" data-song="whiteout" aria-pressed="true"><img src="images/music/jacket-whiteout-original.jpg" alt=""><span><b>WHITEOUT</b>モロースの檻</span></button>
-    <button type="button" class="track" data-song="shadow" aria-pressed="false"><img src="images/music/jacket-shadow-original.jpg" alt=""><span><b>LIKE A SHADOW IN THE DARK</b>Shadow in the Dark</span></button>
-    <button type="button" class="track" data-song="cage" aria-pressed="false"><img src="images/music/jacket-cage-original.jpg" alt=""><span><b>A CAGE OF WIND</b>Windmaker</span></button>
-    <button type="button" class="track" data-song="nest" aria-pressed="false"><img src="images/music/jacket-nest-original.jpg" alt=""><span><b>A NEST OF ASH</b>Malice Striker</span></button>
-    <button type="button" class="track" data-song="deadlock" aria-pressed="false"><img src="images/music/jacket-deadlock-original.jpg" alt=""><span><b>DEADLOCK</b>UNLOCKED / LOCKDOWN</span></button>
-  </div>
-  <div class="btn-row"><a class="btn" href="cd.html">ミニCDを作る</a></div>
-</section>
+<div class="to-cd"><a class="btn" href="cd.html">ミニCDを作る</a></div>
 </main>
 
 <footer class="site-footer">

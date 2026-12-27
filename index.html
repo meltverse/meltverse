@@ -23,29 +23,32 @@
     <nav class="menu" aria-label="メインメニュー">
       <a href="index.html" aria-current="page">PLOT</a>
       <a href="music.html">MUSIC</a>
+      <a href="goods.html">GOODS</a>
       <a href="fanworks.html">FAN WORKS</a>
     </nav>
   </div>
 </header>
 
-<!-- 最初の大きなポスター。下の6枚は新しい順で、押すと入れ替わる -->
+<!-- 最初の大きなポスター。6秒ごとに次の作品へ切り替わる。
+     下に並ぶ小さなポスターは、PLOT LIST の作品から自動で作られる -->
 <section class="hero">
   <div class="hero-poster"><img src="images/plot_images/large/plot_024.jpg" alt="DEINOSUCHUS"></div>
   <div class="hero-text">
-    <h2 class="title">DEINOSUCHUS</h2>
-    <p>異形を狩る教会の処刑人、<ruby>聖贄人<rt>サクリファイサー</rt></ruby>。彼らは殺した異形の血肉を武器に宿して戦い、その武器を使い続けた体は、少しずつ異形へと変わっていく。「主よ、これより私が為す冒涜を、どうかお赦しください」</p>
+    <div class="hero-copy">
+      <h2 class="title">DEINOSUCHUS</h2>
+      <p>異形を狩る教会の処刑人、<ruby>聖贄人<rt>サクリファイサー</rt></ruby>。彼らは殺した異形の血肉を武器に宿して戦い、その武器を使い続けた体は、少しずつ異形へと変わっていく。「主よ、これより私が為す冒涜を、どうかお赦しください」</p>
+    </div>
     <div class="btn-row">
       <a class="btn is-white hero-read" href="plot-24.html">設定を読む</a>
       <a class="btn hero-talk" href="https://zeta-ai.io/ja/plots/313f1757-0a4f-4503-af79-ffd940687e61/profile?share_id=l8eynnh" target="_blank" rel="noopener">zetaでトーク</a>
     </div>
-    <div class="hero-picks">
-      <button type="button" data-plot="plot-24.html" data-poster="images/plot_images/large/plot_024.jpg" aria-pressed="true" aria-label="DEINOSUCHUS"><img src="images/plot_images/web/plot_024.jpg" alt=""></button>
-      <button type="button" data-plot="plot-23.html" data-poster="images/plot_images/large/plot_023.jpg" aria-pressed="false" aria-label="EXERISTES"><img src="images/plot_images/web/plot_023.jpg" alt=""></button>
-      <button type="button" data-plot="plot-22.html" data-poster="images/plot_images/large/plot_022.jpg" aria-pressed="false" aria-label="SAFEGUARD"><img src="images/plot_images/web/plot_022.jpg" alt=""></button>
-      <button type="button" data-plot="plot-21.html" data-poster="images/plot_images/large/plot_021.jpg" aria-pressed="false" aria-label="Shadow in the Dark"><img src="images/plot_images/web/plot_021.jpg" alt=""></button>
-      <button type="button" data-plot="plot-20.html" data-poster="images/plot_images/large/plot_020.jpg" aria-pressed="false" aria-label="Einherjar Cadets"><img src="images/plot_images/web/plot_020.jpg" alt=""></button>
-      <button type="button" data-plot="plot-19.html" data-poster="images/plot_images/large/plot_019.jpg" aria-pressed="false" aria-label="OVIRAPTOR"><img src="images/plot_images/web/plot_019.jpg" alt=""></button>
+    <div class="hero-ctl">
+      <button type="button" class="hero-prev" aria-label="前のプロット"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M15 4l-8 8 8 8"/></svg></button>
+      <span class="hero-pos">1 / 20</span>
+      <button type="button" class="hero-next" aria-label="次のプロット"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M9 4l8 8-8 8"/></svg></button>
+      <button type="button" class="hero-auto" aria-label="自動の切り替えを止める"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4h4.5v16H6zM13.5 4H18v16h-4.5z"/></svg></button>
     </div>
+    <div class="hero-picks"></div>
   </div>
 </section>
 

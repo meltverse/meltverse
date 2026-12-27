@@ -10,7 +10,7 @@
   const clock = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
   const pad = (n, len) => String(n).padStart(len, '0');
 
-  const tracks = Array.from(document.querySelectorAll('.track'));
+  const tracks = Array.from(document.querySelectorAll('.shelf-list button'));
   const versions = Array.from($('versions').children);
   let song;      // 選んでいる曲
   let version;   // ORIGINAL か METAL
@@ -39,7 +39,9 @@
     $('storyTitle').textContent = info.plotTitle;
     $('storyQuote').textContent = info.quote;
     versions.forEach((b, i) => b.setAttribute('aria-pressed', i === versionIndex));
-    tracks.forEach((b) => b.setAttribute('aria-pressed', b.dataset.song === songId));
+    document.querySelector('.shelf').dispatchEvent(new CustomEvent('songpick', {
+      detail: tracks.find((b) => b.dataset.song === songId),
+    }));
 
     lines = [];
     let gap = false;
