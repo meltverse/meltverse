@@ -220,6 +220,37 @@
         });
         shelf.dispatchEvent(new CustomEvent('songpick', { detail: b }));
       }));
+
+      // iPhone・iPadのSafariは、PDFだと「ダウンロード」でも表示してしまう。
+      // そこで、先に読み込んでから「ただのファイル」として渡し、保存させる
+      const isAppleSafari = () => (/iP(hone|ad|od)/.test(navigator.userAgent)
+        || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1))
+        && /Version\/.+Safari/.test(navigator.userAgent);
+      $$('.shop-save').forEach((save) => save.addEventListener('click', async (e) => {
+        if (!isAppleSafari()) return;
+        e.preventDefault();
+        if (save.dataset.busy) return;
+        save.dataset.busy = '1';
+        const { href, download } = save; // 待つ間に別の曲が選ばれても、押したときの曲を保存する
+        const text = save.firstChild;
+        text.data = '準備中…';
+        try {
+          const res = await fetch(href);
+          if (!res.ok) throw new Error(res.status);
+          const url = URL.createObjectURL(new Blob([await res.arrayBuffer()], { type: 'application/octet-stream' }));
+          const a = document.createElement('a');
+          a.href = url;
+          a.download = download;
+          document.body.append(a);
+          a.click();
+          a.remove();
+          setTimeout(() => URL.revokeObjectURL(url), 5 * 60 * 1000);
+        } catch {
+          location.href = href; // うまくいかないときは、これまでどおり表示する
+        }
+        text.data = 'ダウンロード';
+        delete save.dataset.busy;
+      }));
     }
   }
 
