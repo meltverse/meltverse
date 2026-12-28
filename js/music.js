@@ -63,6 +63,7 @@
     say('');
     $('total').textContent = '-:--';
     audio.src = `audio/${version.file}.m4a`;
+    showState(); // 曲を替えたときは pause の知らせが来ないので、ここで表示を合わせる
     update();
   }
 
