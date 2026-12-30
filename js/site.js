@@ -203,6 +203,9 @@
     // MINI CD：選んだ曲に合わせて、お店ごとのPDFボタンを入れ替える
     const title = $('#pdfTitle');
     if (title) {
+      const copyTitle = $('#copyTitle');
+      const copyNote = $('#copyNote');
+      const copyHint = copyNote.textContent;
       songs.forEach((b) => b.addEventListener('click', () => {
         const name = $('span', b).textContent;
         title.textContent = name;
@@ -218,7 +221,22 @@
           save.download = `${name}_${shop.dataset.name}.pdf`;
           save.setAttribute('aria-label', `${label}ダウンロード`);
         });
+        copyTitle.textContent = name;
+        copyNote.textContent = copyHint;
         shelf.dispatchEvent(new CustomEvent('songpick', { detail: b }));
+      }));
+
+      // NFC：選んでいる曲のSUNOのリンクをコピーする。できなかったら、リンクをそのまま見せる
+      $$('.copy button').forEach((b) => b.addEventListener('click', async () => {
+        const id = songs.find((s) => s.getAttribute('aria-pressed') === 'true').dataset.song;
+        const song = SONGS.find((s) => s.id === id);
+        const { name, suno } = song.versions.find((v) => v.name === b.dataset.version);
+        try {
+          await navigator.clipboard.writeText(suno);
+          copyNote.textContent = `${song.title}（${name}）のリンクをコピーしました。`;
+        } catch {
+          copyNote.textContent = suno;
+        }
       }));
 
       // iPhone・iPadのSafariは、PDFだと「ダウンロード」でも表示してしまう。

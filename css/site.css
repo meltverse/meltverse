@@ -360,7 +360,7 @@ rt { font-size: max(.5em, 8px); font-weight: 500; letter-spacing: 0; line-height
 .howto h2 { margin: 0 0 14px; font-size: 25px; line-height: 1.4; }
 .howto h3 { margin: 0 0 14px; font-size: 21px; }
 .howto p { margin: 0 0 16px; }
-.howto .howto-tools { margin-bottom: 32px; }
+.howto .howto-tools { margin-bottom: 16px; }
 .howto .howto-mid { margin: 22px 0 14px; }
 .howto svg { display: block; width: 100%; max-width: 480px; margin: 0 auto; }
 .steps { margin: 0 0 26px; padding: 0; list-style: none; }
@@ -377,6 +377,23 @@ rt { font-size: max(.5em, 8px); font-weight: 500; letter-spacing: 0; line-height
 .cuts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; max-width: 480px; margin: 0 auto; }
 .howto .cuts p { margin: 4px 0 0; text-align: center; font-size: 14px; line-height: 1.5; }
 .gap { height: 20px; }
+.to-tips { display: flex; align-items: center; justify-content: center; min-height: 50px; margin: 0 0 36px; padding: 0 18px; background: #17181b; color: #fff; font-weight: 700; text-decoration: none; }
+.to-tips:hover, .copy button:hover { background: #33363c; }
+.to-tips:focus-visible, .copy button:focus-visible { outline-color: #17181b; }
+#tips { scroll-margin-top: 20px; }
+.tips > section { padding: 26px 0 34px; border-top: 1px solid #cfd2d6; }
+.tips h4 { margin: 0 0 6px; font-size: 17px; line-height: 1.5; font-weight: 700; }
+.tips h5 { margin: 30px 0 6px; font-size: 16px; line-height: 1.5; }
+.tips h4 + h5 { margin-top: 14px; }
+.nfc-steps > div:first-child h5 { margin-top: 0; }
+.nfc-steps ol { margin: 0; padding-left: 1.5em; }
+.nfc-steps li { padding: 3px 0; }
+.copy { margin: 12px 0 16px; padding: 16px 16px 18px; background: #dde0e5; }
+.copy b { display: block; margin: 0 0 10px; line-height: 1.5; }
+.copy > div { display: flex; gap: 8px; }
+.copy button { flex: 1; min-width: 0; min-height: 48px; padding: 0 8px; border: 0; background: #17181b; color: #fff; font-size: 14px; font-weight: 700; }
+.howto .copy p { margin: 10px 0 0; font-size: 13px; line-height: 1.6; color: #50565e; }
+.howto .nfc-note { margin: 14px 0 0; font-size: 14px; line-height: 1.7; color: #50565e; }
 
 /* ============ FAN WORKS ============ */
 .fan { max-width: 720px; margin: 0 auto; padding: 14px 18px 48px; }
@@ -518,6 +535,11 @@ rt { font-size: max(.5em, 8px); font-weight: 500; letter-spacing: 0; line-height
   .ways { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 36px; }
   .size-check { display: grid; grid-template-columns: 1fr 1.6fr; gap: 36px; align-items: center; border-top: 1px solid #cfd2d6; }
   .size-check > div { border: 0; }
+  .to-tips { max-width: 560px; }
+  .tips { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 64px; }
+  .tips > .nfc { grid-column: 1 / -1; }
+  .nfc-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 44px; margin-top: 24px; }
+  .nfc-steps h5 { margin-top: 0; }
 
   .fan, .guide { padding-bottom: 70px; }
   .guide-link { padding: 30px 24px 6px; }
